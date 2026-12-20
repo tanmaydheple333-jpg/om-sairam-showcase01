@@ -1,0 +1,1630 @@
+ठीक आहे, 7620874689 काढून टाकलं आहे — आता फक्त 8983893237 हाच नंबर WhatsApp, Call आणि Developer Desk मध्ये आहे:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OM SAIRAM BUILDERS &amp; DEVELOPERS — Architectural Showcase</title>
+  <meta name="description" content="Ultra-luxury editorial monograph for OM SAIRAM BUILDERS & DEVELOPERS. Explore 1 BHK, 2 BHK, 3 BHK residences and Premium Duplex Row Houses." />
+
+  <!-- Google Fonts: Cinzel, Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #090806;
+      --bg-elevated: #0E0C09;
+      --card: #12100C;
+      --card-hover: #17140F;
+      --gold: #D4AF37;
+      --gold-bright: #EBD07A;
+      --gold-border: rgba(212, 175, 55, 0.28);
+      --gold-border-soft: rgba(212, 175, 55, 0.14);
+      --gold-glow: rgba(212, 175, 55, 0.08);
+      --ivory: #F7F4EC;
+      --muted: #B6AFA0;
+      --muted-dim: #7F786B;
+      --radius: 14px;
+      --radius-sm: 8px;
+      --font-display: 'Cinzel', Georgia, serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 55, 0.09), transparent 60%),
+        var(--bg);
+      color: var(--ivory);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    @media (min-width: 768px) {
+      .container { padding: 0 36px; }
+    }
+
+    /* Hairline Dividers */
+    .gold-rule {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-border), transparent);
+      border: none;
+      margin: 0;
+    }
+
+    /* Sticky Navigation Bar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(9, 8, 6, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--gold-border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 76px;
+      padding: 12px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .crest-svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: clamp(0.78rem, 1.8vw, 0.96rem);
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--ivory);
+      line-height: 1.25;
+    }
+
+    .brand-sub {
+      font-size: 0.65rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    @media (min-width: 860px) {
+      .nav-links { display: flex; }
+    }
+
+    .nav-links a {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color 0.2s ease;
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: var(--gold);
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:hover { color: var(--gold-bright); }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 18px;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bg);
+      background: var(--gold);
+      transition: background 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold-bright);
+      transform: translateY(-1px);
+    }
+
+    /* Typography Helpers */
+    .eyebrow {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.75;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--ivory);
+      margin-top: 10px;
+    }
+
+    .section-title em {
+      font-style: italic;
+      color: var(--gold-bright);
+      font-weight: 500;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      font-size: 0.96rem;
+      max-width: 640px;
+      margin-top: 12px;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 48px 0 56px;
+    }
+
+    @media (min-width: 960px) {
+      .hero { padding: 72px 0 64px; }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr 1.08fr;
+        gap: 52px;
+      }
+    }
+
+    .hero-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(2.35rem, 5vw, 3.85rem);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      color: var(--ivory);
+      margin-top: 16px;
+    }
+
+    .hero-heading em {
+      font-style: italic;
+      color: var(--gold-bright);
+      font-weight: 400;
+    }
+
+    .hero-copy {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-top: 20px;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 26px;
+      background: var(--gold);
+      color: var(--bg);
+      border: 1px solid var(--gold);
+      border-radius: var(--radius-sm);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-bright);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px -12px rgba(212, 175, 55, 0.55);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 24px;
+      background: rgba(18, 16, 12, 0.65);
+      color: var(--gold-bright);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-sm);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      background: rgba(212, 175, 55, 0.1);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Frame */
+    .hero-frame {
+      background: var(--card);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius);
+      padding: 12px;
+      box-shadow: 0 28px 70px -30px rgba(0, 0, 0, 0.9);
+      position: relative;
+    }
+
+    .hero-img-wrap {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #0b0907;
+      aspect-ratio: 16 / 10;
+    }
+
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: filter 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s ease;
+    }
+
+    .hero-frame:hover .hero-img-wrap img {
+      transform: scale(1.02);
+    }
+
+    .mood-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+      padding: 10px 6px 4px;
+      border-top: 1px solid var(--gold-border-soft);
+    }
+
+    .mood-label {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted-dim);
+      font-weight: 600;
+    }
+
+    .mood-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .mood-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--gold-border-soft);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .mood-btn:hover {
+      border-color: var(--gold);
+      color: var(--ivory);
+    }
+
+    .mood-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--bg);
+    }
+
+    .plate-note {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 8px;
+      padding: 0 6px;
+      display: none;
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 44px;
+    }
+
+    @media (min-width: 820px) {
+      .trust-strip {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+    }
+
+    .trust-item {
+      background: rgba(18, 16, 12, 0.75);
+      border: 1px solid var(--gold-border-soft);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      backdrop-filter: blur(8px);
+      transition: border-color 0.25s ease;
+    }
+
+    .trust-item:hover {
+      border-color: var(--gold-border);
+    }
+
+    .trust-kicker {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .trust-val {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      color: var(--ivory);
+      margin-top: 4px;
+    }
+
+    /* Section Spacing */
+    section.band {
+      padding: 72px 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    @media (min-width: 860px) {
+      .section-head.split {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    /* Filter Tabs */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-tab {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--gold-border-soft);
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-tab:hover {
+      border-color: var(--gold);
+      color: var(--ivory);
+    }
+
+    .filter-tab.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--bg);
+    }
+
+    /* Property Configuration Cards */
+    .config-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 760px) {
+      .config-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+      }
+    }
+
+    .prop-card {
+      background: linear-gradient(180deg, #15120D 0%, var(--card) 100%);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.28s ease;
+    }
+
+    .prop-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      box-shadow: 0 22px 44px -26px rgba(212, 175, 55, 0.35);
+      background: linear-gradient(180deg, #1A1610 0%, var(--card-hover) 100%);
+    }
+
+    .prop-card.is-hidden {
+      display: none;
+    }
+
+    .prop-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .prop-badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--gold-border);
+      border-radius: 999px;
+      padding: 4px 11px;
+    }
+
+    .prop-price {
+      text-align: right;
+    }
+
+    .prop-price-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted-dim);
+    }
+
+    .prop-price-val {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--gold-bright);
+      line-height: 1.2;
+      margin-top: 2px;
+    }
+
+    .prop-title {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--ivory);
+      margin-top: 12px;
+    }
+
+    .spec-pair {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(9, 8, 6, 0.65);
+      border: 1px solid var(--gold-border-soft);
+    }
+
+    .spec-label {
+      font-size: 0.66rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted-dim);
+    }
+
+    .spec-val {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--ivory);
+      margin-top: 2px;
+    }
+
+    .prop-breakdown {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-top: 14px;
+    }
+
+    .prop-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--gold-border-soft);
+    }
+
+    .prop-possession {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .prop-possession strong {
+      color: var(--ivory);
+      font-weight: 600;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      margin-top: 40px;
+      background: var(--card);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+    }
+
+    .table-head-label {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--gold-border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .table-head-label h3 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: var(--ivory);
+    }
+
+    .table-head-label span {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    table.compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      font-size: 0.88rem;
+    }
+
+    table.compare-table th {
+      text-align: left;
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--gold-border-soft);
+      background: rgba(9, 8, 6, 0.45);
+      font-weight: 700;
+    }
+
+    table.compare-table td {
+      padding: 14px 20px;
+      color: var(--muted);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.08);
+    }
+
+    table.compare-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.compare-table td:first-child {
+      color: var(--ivory);
+      font-weight: 600;
+    }
+
+    table.compare-table td.price-cell {
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    table.compare-table tbody tr:hover td {
+      background: rgba(212, 175, 55, 0.04);
+    }
+
+    /* Amenities 3x2 Typographic Grid */
+    .amenities-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .amenities-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 960px) {
+      .amenities-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    }
+
+    .amenity-card {
+      background: var(--card);
+      border: 1px solid var(--gold-border-soft);
+      border-radius: var(--radius);
+      padding: 26px 24px;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .amenity-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+
+    .amenity-num {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      letter-spacing: 0.24em;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .amenity-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--ivory);
+      line-height: 1.3;
+    }
+
+    .amenity-desc {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.6;
+    }
+
+    /* Inquiry Section */
+    .inquiry-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    @media (min-width: 920px) {
+      .inquiry-layout {
+        grid-template-columns: 1.25fr 0.75fr;
+        gap: 32px;
+        align-items: start;
+      }
+    }
+
+    .inquiry-card {
+      background: linear-gradient(180deg, #15120D 0%, var(--card) 100%);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    @media (min-width: 640px) {
+      .inquiry-card { padding: 34px; }
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .form-grid { grid-template-columns: repeat(2, 1fr); }
+      .span-2 { grid-column: 1 / -1; }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: var(--bg);
+      color: var(--ivory);
+      border: 1px solid var(--gold-border-soft);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.92rem;
+      font-family: var(--font-sans);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+    }
+
+    .field textarea {
+      min-height: 104px;
+      resize: vertical;
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .confirm-banner {
+      display: none;
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--gold);
+      color: var(--ivory);
+      font-size: 0.86rem;
+    }
+
+    .confirm-banner strong {
+      color: var(--gold-bright);
+    }
+
+    /* Direct Concierge Card */
+    .concierge-card {
+      background: var(--card);
+      border: 1px solid var(--gold-border-soft);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .concierge-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--ivory);
+    }
+
+    .concierge-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .concierge-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .concierge-divider {
+      height: 1px;
+      background: var(--gold-border-soft);
+    }
+
+    .concierge-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .concierge-meta strong {
+      color: var(--gold-bright);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--gold-border);
+      padding: 36px 0 42px;
+      margin-top: 32px;
+      background: rgba(9, 8, 6, 0.9);
+      text-align: center;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 0.86rem;
+      letter-spacing: 0.2em;
+      color: var(--gold-bright);
+      text-transform: uppercase;
+    }
+
+    .footer-credit {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      margin-top: 10px;
+      text-transform: uppercase;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 60;
+      background: #17140F;
+      color: var(--gold-bright);
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .prop-card, .amenity-card, .hero-img-wrap img { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#overview" class="brand" aria-label="OM SAIRAM BUILDERS & DEVELOPERS Home">
+        <!-- Custom Geometric SVG "OS" Monogram Crest -->
+        <svg class="crest-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="32,3 59,18 59,46 32,61 5,46 5,18" stroke="#D4AF37" stroke-width="1.8" fill="#12100C" />
+          <polygon points="32,8 54,20.5 54,43.5 32,56 10,43.5 10,20.5" stroke="#D4AF37" stroke-opacity="0.38" stroke-width="1" />
+          <text x="32" y="38.5" text-anchor="middle" fill="#D4AF37" font-family="Cinzel, Georgia, serif" font-size="20" font-weight="600" letter-spacing="1.5">OS</text>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">OM SAIRAM BUILDERS &amp; DEVELOPERS</span>
+          <span class="brand-sub">Signature Residences Monograph</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#overview">Overview</a>
+        <a href="#configurations">Configurations</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#inquiry">Inquiry</a>
+      </nav>
+
+      <a href="#inquiry" class="nav-cta">Book Visit</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Single-Image Architecture) -->
+    <section id="overview" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="reveal">
+            <span class="eyebrow">Architectural Monograph</span>
+            <h1 class="hero-heading">
+              Enduring form, <em>quietly composed.</em>
+            </h1>
+            <p class="hero-copy">
+              Crafted by OM SAIRAM BUILDERS &amp; DEVELOPERS, this curated collection pairs
+              timeless architectural proportion with brushed champagne detailing — offering
+              1, 2 &amp; 3 BHK residences alongside private duplex row houses.
+            </p>
+            <div class="hero-actions">
+              <a href="#configurations" class="btn-primary">Explore Configurations</a>
+              <a href="#inquiry" class="btn-outline">Schedule Site Visit</a>
+            </div>
+          </div>
+
+          <div class="hero-frame reveal">
+            <div class="hero-img-wrap">
+              <img
+                id="heroImage"
+                src="./hero.jpg"
+                alt="OM SAIRAM BUILDERS & DEVELOPERS Signature Residence"
+                onerror="applyHeroFallback(this)"
+              />
+            </div>
+            <div class="mood-bar" aria-label="Hero Lighting Presets">
+              <span class="mood-label">Lighting Mood</span>
+              <div class="mood-group">
+                <button type="button" class="mood-btn active" data-filter="none">Signature</button>
+                <button type="button" class="mood-btn" data-filter="contrast(1.1) saturate(1.24) sepia(0.18)">Warm Gold</button>
+                <button type="button" class="mood-btn" data-filter="grayscale(1) contrast(1.16)">Monochrome</button>
+                <button type="button" class="mood-btn" data-filter="brightness(0.76) contrast(1.26)">Nocturne</button>
+              </div>
+            </div>
+            <p id="plateNote" class="plate-note">
+              Fallback architectural plate active — place your photograph at <strong>./hero.jpg</strong> in the repository root.
+            </p>
+          </div>
+        </div>
+
+        <!-- Key Trust Strip -->
+        <div class="trust-strip reveal" aria-label="Project Trust Highlights">
+          <div class="trust-item">
+            <div class="trust-kicker">Compliance</div>
+            <div class="trust-val">RERA Approved</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-kicker">Connectivity</div>
+            <div class="trust-val">Prime Location</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-kicker">Timeline</div>
+            <div class="trust-val">Ready / Under Construction</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-kicker">Direct Developer</div>
+            <div class="trust-val">Zero Brokerage</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="gold-rule" />
+
+    <!-- Property Configurations & Pricing Section -->
+    <section id="configurations" class="band">
+      <div class="container">
+        <div class="section-head split reveal">
+          <div>
+            <span class="eyebrow">Residences &amp; Pricing</span>
+            <h2 class="section-title">Property <em>Configurations</em></h2>
+            <p class="section-lead">
+              Filter by residence typology to compare carpet area, built-up space, pricing, and
+              room specifications. Select any residence to pre-fill your private site visit request.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter Property Configurations">
+            <button type="button" class="filter-tab active" data-type="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-type="1bhk" role="tab" aria-selected="false">1 BHK</button>
+            <button type="button" class="filter-tab" data-type="2bhk" role="tab" aria-selected="false">2 BHK</button>
+            <button type="button" class="filter-tab" data-type="3bhk" role="tab" aria-selected="false">3 BHK</button>
+            <button type="button" class="filter-tab" data-type="rowhouse" role="tab" aria-selected="false">Row House</button>
+          </div>
+        </div>
+
+        <!-- Architectural Cards -->
+        <div class="config-grid" id="configGrid">
+          <!-- 1 BHK -->
+          <article class="prop-card reveal" data-category="1bhk">
+            <div>
+              <div class="prop-top">
+                <span class="prop-badge">1 BHK</span>
+                <div class="prop-price">
+                  <div class="prop-price-label">Starting From</div>
+                  <div class="prop-price-val">₹24.5 Lakhs*</div>
+                </div>
+              </div>
+              <h3 class="prop-title">1 BHK Luxury Flat</h3>
+              <div class="spec-pair">
+                <div>
+                  <div class="spec-label">Carpet Area</div>
+                  <div class="spec-val">485 sq. ft.</div>
+                </div>
+                <div>
+                  <div class="spec-label">Built-up Area</div>
+                  <div class="spec-val">650 sq. ft.</div>
+                </div>
+              </div>
+              <p class="prop-breakdown">
+                1 Bedroom, Hall, Modular Kitchen, 1 Bathroom, 1 Balcony, Covered Two-Wheeler Parking.
+              </p>
+            </div>
+            <div class="prop-foot">
+              <div class="prop-possession">Status: <strong>Ready / Under Construction</strong></div>
+              <button type="button" class="btn-outline book-visit-btn" data-config="1 BHK Luxury Flat">Book Site Visit</button>
+            </div>
+          </article>
+
+          <!-- 2 BHK -->
+          <article class="prop-card reveal" data-category="2bhk">
+            <div>
+              <div class="prop-top">
+                <span class="prop-badge">2 BHK &bull; Signature</span>
+                <div class="prop-price">
+                  <div class="prop-price-label">Starting From</div>
+                  <div class="prop-price-val">₹38.5 Lakhs*</div>
+                </div>
+              </div>
+              <h3 class="prop-title">2 BHK Signature Flat</h3>
+              <div class="spec-pair">
+                <div>
+                  <div class="spec-label">Carpet Area</div>
+                  <div class="spec-val">740 sq. ft.</div>
+                </div>
+                <div>
+                  <div class="spec-label">Built-up Area</div>
+                  <div class="spec-val">980 sq. ft.</div>
+                </div>
+              </div>
+              <p class="prop-breakdown">
+                2 Bedrooms (1 Master), Spacious Hall, Kitchen + Dry Balcony, 2 Bathrooms, 2 Balconies, Covered Car Parking.
+              </p>
+            </div>
+            <div class="prop-foot">
+              <div class="prop-possession">Status: <strong>Ready / Under Construction</strong></div>
+              <button type="button" class="btn-outline book-visit-btn" data-config="2 BHK Signature Flat">Book Site Visit</button>
+            </div>
+          </article>
+
+          <!-- 3 BHK -->
+          <article class="prop-card reveal" data-category="3bhk">
+            <div>
+              <div class="prop-top">
+                <span class="prop-badge">3 BHK &bull; Grand</span>
+                <div class="prop-price">
+                  <div class="prop-price-label">Starting From</div>
+                  <div class="prop-price-val">₹56.0 Lakhs*</div>
+                </div>
+              </div>
+              <h3 class="prop-title">3 BHK Grand Flat</h3>
+              <div class="spec-pair">
+                <div>
+                  <div class="spec-label">Carpet Area</div>
+                  <div class="spec-val">1,050 sq. ft.</div>
+                </div>
+                <div>
+                  <div class="spec-label">Built-up Area</div>
+                  <div class="spec-val">1,380 sq. ft.</div>
+                </div>
+              </div>
+              <p class="prop-breakdown">
+                3 Bedrooms (2 Master), Large Living &amp; Dining, Kitchen + Utility, 3 Bathrooms, Wide Sit-out Balcony, Dedicated Car Parking.
+              </p>
+            </div>
+            <div class="prop-foot">
+              <div class="prop-possession">Status: <strong>Under Construction</strong></div>
+              <button type="button" class="btn-outline book-visit-btn" data-config="3 BHK Grand Flat">Book Site Visit</button>
+            </div>
+          </article>
+
+          <!-- Row House -->
+          <article class="prop-card reveal" data-category="rowhouse">
+            <div>
+              <div class="prop-top">
+                <span class="prop-badge">Duplex &bull; Row House</span>
+                <div class="prop-price">
+                  <div class="prop-price-label">Starting From</div>
+                  <div class="prop-price-val">₹78.0 Lakhs*</div>
+                </div>
+              </div>
+              <h3 class="prop-title">Premium Duplex Row House</h3>
+              <div class="spec-pair">
+                <div>
+                  <div class="spec-label">Carpet Area</div>
+                  <div class="spec-val">1,450 sq. ft.</div>
+                </div>
+                <div>
+                  <div class="spec-label">Plot Area</div>
+                  <div class="spec-val">1,100 sq. ft.</div>
+                </div>
+              </div>
+              <p class="prop-breakdown">
+                3/4 BHK Duplex, Private Front Lawn, Double-Height Living Room, Kitchen + Store, Terrace, Private Covered Car Parking.
+              </p>
+            </div>
+            <div class="prop-foot">
+              <div class="prop-possession">Status: <strong>Limited Inventory</strong></div>
+              <button type="button" class="btn-outline book-visit-btn" data-config="Premium Duplex Row House">Book Site Visit</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Side-by-Side Comparison Table -->
+        <div class="table-wrap reveal">
+          <div class="table-head-label">
+            <h3>Side-by-Side Comparison</h3>
+            <span>Quick Scan</span>
+          </div>
+          <table class="compare-table" aria-label="Property Comparison Table">
+            <thead>
+              <tr>
+                <th>Type</th>
+                <th>Area</th>
+                <th>Price</th>
+                <th>Possession</th>
+                <th>Parking</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1 BHK Luxury Flat</td>
+                <td>485 Carpet / 650 Built-up sq. ft.</td>
+                <td class="price-cell">₹24.5 Lakhs onwards</td>
+                <td>Ready / Under Construction</td>
+                <td>Covered Two-Wheeler</td>
+              </tr>
+              <tr>
+                <td>2 BHK Signature Flat</td>
+                <td>740 Carpet / 980 Built-up sq. ft.</td>
+                <td class="price-cell">₹38.5 Lakhs onwards</td>
+                <td>Ready / Under Construction</td>
+                <td>Covered Car Parking</td>
+              </tr>
+              <tr>
+                <td>3 BHK Grand Flat</td>
+                <td>1,050 Carpet / 1,380 Built-up sq. ft.</td>
+                <td class="price-cell">₹56.0 Lakhs onwards</td>
+                <td>Under Construction</td>
+                <td>Dedicated Car Parking</td>
+              </tr>
+              <tr>
+                <td>Premium Duplex Row House</td>
+                <td>1,450 Carpet / 1,100 Plot sq. ft.</td>
+                <td class="price-cell">₹78.0 Lakhs onwards</td>
+                <td>Limited Inventory</td>
+                <td>Private Covered Car Parking</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <hr class="gold-rule" />
+
+    <!-- Amenities & Project Highlights Section (3x2 Icon-Free Typographic Grid) -->
+    <section id="amenities" class="band">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Thoughtful Infrastructure</span>
+          <h2 class="section-title">Amenities &amp; <em>Project Highlights</em></h2>
+          <p class="section-lead">
+            Every essential curated for calm, secure, and sustainable everyday living.
+          </p>
+        </div>
+
+        <div class="amenities-grid">
+          <div class="amenity-card reveal">
+            <span class="amenity-num">01</span>
+            <h3 class="amenity-title">24x7 Security &amp; CCTV</h3>
+            <p class="amenity-desc">Round-the-clock perimeter surveillance and controlled entry points for complete peace of mind.</p>
+          </div>
+          <div class="amenity-card reveal">
+            <span class="amenity-num">02</span>
+            <h3 class="amenity-title">Landscaped Garden</h3>
+            <p class="amenity-desc">Curated green pockets and quiet seating walkways designed for morning and evening respite.</p>
+          </div>
+          <div class="amenity-card reveal">
+            <span class="amenity-num">03</span>
+            <h3 class="amenity-title">Children's Play Zone</h3>
+            <p class="amenity-desc">Dedicated, safe outdoor play area nestled away from vehicular movement within the campus.</p>
+          </div>
+          <div class="amenity-card reveal">
+            <span class="amenity-num">04</span>
+            <h3 class="amenity-title">Solar Water &amp; Power Backup</h3>
+            <p class="amenity-desc">Energy-efficient solar water heating paired with essential power backup for uninterrupted comfort.</p>
+          </div>
+          <div class="amenity-card reveal">
+            <span class="amenity-num">05</span>
+            <h3 class="amenity-title">Lift with ARD</h3>
+            <p class="amenity-desc">High-reliability elevator equipped with Automatic Rescue Device for safe vertical mobility.</p>
+          </div>
+          <div class="amenity-card reveal">
+            <span class="amenity-num">06</span>
+            <h3 class="amenity-title">Rainwater Harvesting &amp; Ample Parking</h3>
+            <p class="amenity-desc">Eco-conscious water recharge systems alongside well-planned covered parking bays for residents.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="gold-rule" />
+
+    <!-- Private Inquiry & Site Visit Form (localStorage Enabled) -->
+    <section id="inquiry" class="band">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Private Desk</span>
+          <h2 class="section-title">Inquiry &amp; <em>Site Visit</em></h2>
+          <p class="section-lead">
+            Reserve a private walkthrough with the developer desk. Your inquiry is saved locally on this device so you can revisit or update it anytime.
+          </p>
+        </div>
+
+        <div class="inquiry-layout">
+          <form id="inquiryForm" class="inquiry-card reveal">
+            <div class="form-grid">
+              <div class="field">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" name="fullName" type="text" placeholder="Enter your full name" required />
+              </div>
+              <div class="field">
+                <label for="phoneNumber">Phone Number</label>
+                <input id="phoneNumber" name="phoneNumber" type="tel" placeholder="+91 89838 93237" required />
+              </div>
+              <div class="field">
+                <label for="preferredConfig">Preferred Configuration</label>
+                <select id="preferredConfig" name="preferredConfig">
+                  <option value="1 BHK Luxury Flat">1 BHK Luxury Flat</option>
+                  <option value="2 BHK Signature Flat" selected>2 BHK Signature Flat</option>
+                  <option value="3 BHK Grand Flat">3 BHK Grand Flat</option>
+                  <option value="Premium Duplex Row House">Premium Duplex Row House</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="visitDateTime">Preferred Visit Date &amp; Time</label>
+                <input id="visitDateTime" name="visitDateTime" type="datetime-local" />
+              </div>
+              <div class="field span-2">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Share preferred floor, Vastu needs, or questions..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Save Site Visit Inquiry</button>
+              <button type="button" id="copyInquiryBtn" class="btn-outline">Copy Summary</button>
+            </div>
+
+            <div id="confirmBanner" class="confirm-banner" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="concierge-card reveal">
+            <span class="eyebrow">Direct Concierge</span>
+            <h3>WhatsApp / Call Inquiry</h3>
+            <p>
+              Connect directly with Tanmay (Dada) Dheple for site visits, floor plans, and booking details.
+            </p>
+            <div class="concierge-btns">
+              <a id="whatsappBtn" href="https://wa.me/918983893237" target="_blank" rel="noopener noreferrer" class="btn-primary">WhatsApp Inquiry (89838 93237)</a>
+              <a id="callBtn" href="tel:+918983893237" class="btn-outline">Call Desk (89838 93237)</a>
+            </div>
+            <div class="concierge-divider"></div>
+            <div class="concierge-meta">
+              <strong>Developer Desk:</strong> OM SAIRAM BUILDERS &amp; DEVELOPERS<br />
+              <strong>Contact:</strong> Tanmay (Dada) Dheple (8983893237)<br />
+              <strong>Direct Benefit:</strong> Zero Brokerage &bull; RERA Approved<br />
+              <strong>Pricing Note:</strong> *Prices shown are indicative base ranges excluding statutory taxes &amp; registration.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-brand">OM SAIRAM BUILDERS &amp; DEVELOPERS</div>
+      <div class="footer-credit">Designed &amp; Developed by TANMAY DHEPLE &bull; OM SAIRAM BUILDERS &amp; DEVELOPERS</div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Copied to clipboard</div>
+
+  <script>
+    // 1. Embedded dark-gold SVG architectural fallback for ./hero.jpg
+    function applyHeroFallback(img) {
+      if (img.dataset.fallbackApplied) return;
+      img.dataset.fallbackApplied = "1";
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1E1911"/>
+            <stop offset="55%" stop-color="#100E0A"/>
+            <stop offset="100%" stop-color="#070604"/>
+          </linearGradient>
+          <linearGradient id="goldRule" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.1"/>
+            <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.85"/>
+            <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.1"/>
+          </linearGradient>
+        </defs>
+        <rect width="1200" height="750" fill="url(#bg)"/>
+        <!-- Architectural elevation lines -->
+        <g stroke="#D4AF37" stroke-opacity="0.16" stroke-width="1.5" fill="none">
+          <rect x="120" y="130" width="960" height="490"/>
+          <rect x="150" y="160" width="900" height="430"/>
+          <line x1="360" y1="160" x2="360" y2="590"/>
+          <line x1="840" y1="160" x2="840" y2="590"/>
+          <line x1="150" y1="490" x2="1050" y2="490"/>
+        </g>
+        <line x1="200" y1="265" x2="1000" y2="265" stroke="url(#goldRule)" stroke-width="1.5"/>
+        <line x1="200" y1="455" x2="1000" y2="455" stroke="url(#goldRule)" stroke-width="1.5"/>
+        <text x="600" y="315" text-anchor="middle" fill="#D4AF37" font-family="Georgia, serif" font-size="22" letter-spacing="8">SIGNATURE RESIDENCE MONOGRAPH</text>
+        <text x="600" y="382" text-anchor="middle" fill="#F7F4EC" font-family="Georgia, serif" font-size="44" font-weight="600">OM SAIRAM BUILDERS &amp; DEVELOPERS</text>
+        <text x="600" y="428" text-anchor="middle" fill="#B6AFA0" font-family="sans-serif" font-size="18" letter-spacing="2">1, 2 &amp; 3 BHK RESIDENCES &bull; PREMIUM DUPLEX ROW HOUSES</text>
+      </svg>`;
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      const note = document.getElementById("plateNote");
+      if (note) note.style.display = "block";
+    }
+
+    // Toast helper
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    // 2. Hero Lighting / Mood Presets
+    const heroImage = document.getElementById("heroImage");
+    document.querySelectorAll(".mood-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".mood-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        heroImage.style.filter = btn.dataset.filter;
+      });
+    });
+
+    // 3. Property Configuration Filter Tabs
+    const filterTabs = document.querySelectorAll(".filter-tab");
+    const propCards = document.querySelectorAll(".prop-card");
+
+    filterTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const type = tab.dataset.type;
+        filterTabs.forEach((t) => {
+          const active = t === tab;
+          t.classList.toggle("active", active);
+          t.setAttribute("aria-selected", String(active));
+        });
+        propCards.forEach((card) => {
+          const match = type === "all" || card.dataset.category === type;
+          card.classList.toggle("is-hidden", !match);
+        });
+      });
+    });
+
+    // 4. "Book Site Visit" auto-fills inquiry form & smooth-scrolls to #inquiry
+    const configSelect = document.getElementById("preferredConfig");
+    const inquirySection = document.getElementById("inquiry");
+
+    document.querySelectorAll(".book-visit-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const config = btn.dataset.config;
+        if (config && configSelect) {
+          configSelect.value = config;
+        }
+        inquirySection.scrollIntoView({ behavior: "smooth", block: "start" });
+        setTimeout(() => {
+          document.getElementById("fullName").focus({ preventScroll: true });
+        }, 550);
+        showToast("Selected: " + config);
+      });
+    });
+
+    // 5. Private Inquiry Form with localStorage persistence
+    const STORAGE_KEY = "os_builders_inquiry_v1";
+    const inquiryForm = document.getElementById("inquiryForm");
+    const confirmBanner = document.getElementById("confirmBanner");
+
+    function getFormPayload() {
+      return {
+        fullName: document.getElementById("fullName").value.trim(),
+        phoneNumber: document.getElementById("phoneNumber").value.trim(),
+        preferredConfig: document.getElementById("preferredConfig").value,
+        visitDateTime: document.getElementById("visitDateTime").value,
+        message: document.getElementById("message").value.trim(),
+        savedAt: new Date().toLocaleString()
+      };
+    }
+
+    function syncWhatsAppLink() {
+      const waBtn = document.getElementById("whatsappBtn");
+      if (!waBtn) return;
+      waBtn.href = "https://wa.me/918983893237?text=" + encodeURIComponent(buildSummaryText());
+    }
+
+    function showConfirmation(data, restored = false) {
+      confirmBanner.style.display = "block";
+      confirmBanner.innerHTML =
+        `<strong>${restored ? "Last saved inquiry restored" : "Inquiry saved successfully"}:</strong> ` +
+        `${data.fullName || "Guest"} &bull; ${data.preferredConfig}` +
+        (data.visitDateTime ? ` &bull; Visit: ${data.visitDateTime.replace("T", " ")}` : "") +
+        ` <span style="color:#B6AFA0;">(${data.savedAt || "this device"})</span>`;
+    }
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+      if (saved && saved.fullName) {
+        document.getElementById("fullName").value = saved.fullName || "";
+        document.getElementById("phoneNumber").value = saved.phoneNumber || "";
+        if (saved.preferredConfig) document.getElementById("preferredConfig").value = saved.preferredConfig;
+        document.getElementById("visitDateTime").value = saved.visitDateTime || "";
+        document.getElementById("message").value = saved.message || "";
+        showConfirmation(saved, true);
+      }
+    } catch {
+      // Ignore storage errors
+    }
+
+    inquiryForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const payload = getFormPayload();
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+      } catch {
+        // Ignore storage errors
+      }
+      syncWhatsAppLink();
+      showConfirmation(payload, false);
+      showToast("Site visit inquiry saved");
+    });
+
+    inquiryForm.addEventListener("input", syncWhatsAppLink);
+    inquiryForm.addEventListener("change", syncWhatsAppLink);
+
+    function buildSummaryText() {
+      const p = getFormPayload();
+      return (
+        `OM SAIRAM BUILDERS & DEVELOPERS — Site Visit Inquiry\n` +
+        `Name: ${p.fullName || "N/A"}\n` +
+        `Phone: ${p.phoneNumber || "N/A"}\n` +
+        `Configuration: ${p.preferredConfig}\n` +
+        `Preferred Visit: ${p.visitDateTime ? p.visitDateTime.replace("T", " ") : "Flexible"}\n` +
+        `Message: ${p.message || "Please share brochure & floor plans."}`
+      );
+    }
+
+    function copyToClipboard(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch {
+        showToast("Please copy manually");
+      }
+      document.body.removeChild(ta);
+    }
+
+    document.getElementById("copyInquiryBtn").addEventListener("click", () => {
+      copyToClipboard(buildSummaryText(), "Inquiry summary copied");
+    });
+
+    syncWhatsAppLink();
+
+    // 6. Scroll Reveal Animations
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -30px 0px" });
+
+      document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+    } else {
+      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
+    }
+  </script>
+</body>
+</html>
